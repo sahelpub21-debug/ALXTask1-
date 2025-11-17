@@ -1,0 +1,1864 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALX Morocco 2026 Strategy</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+            background: #f5f7fa;
+            padding: 20px;
+        }
+        
+        .slide {
+            background: white;
+            max-width: 1400px;
+            margin: 0 auto 40px auto;
+            padding: 60px 80px;
+            min-height: 700px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            page-break-after: always;
+            border-bottom: 5px solid #00d084;
+        }
+        
+        .slide-number {
+            color: #95a5a6;
+            font-size: 14px;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+        
+        h1 {
+            font-size: 42px;
+            font-weight: 800;
+            color: #1a1a1a;
+            margin-bottom: 30px;
+            line-height: 1.2;
+        }
+        
+        h2 {
+            font-size: 28px;
+            font-weight: 700;
+            color: #2c3e50;
+            margin: 30px 0 20px 0;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #00d084;
+        }
+        
+        h3 {
+            font-size: 20px;
+            font-weight: 700;
+            color: #34495e;
+            margin: 20px 0 15px 0;
+        }
+        
+        .three-column {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            margin: 30px 0;
+        }
+        
+        .two-column {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin: 30px 0;
+        }
+        
+        .box {
+            background: #f8f9fa;
+            padding: 25px;
+            border-radius: 8px;
+            border-left: 4px solid #00d084;
+        }
+        
+        .box.blue { border-left-color: #3498db; background: #eaf2f8; }
+        .box.purple { border-left-color: #9b59b6; background: #f4ecf7; }
+        .box.orange { border-left-color: #f39c12; background: #fef9e7; }
+        .box.red { border-left-color: #e74c3c; background: #fadbd8; }
+        
+        .highlight-box {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 10px;
+            margin: 25px 0;
+            font-size: 16px;
+            line-height: 1.7;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 25px 0;
+            font-size: 14px;
+        }
+        
+        thead {
+            background: #2c3e50;
+            color: white;
+        }
+        
+        th {
+            padding: 14px;
+            text-align: left;
+            font-weight: 700;
+            text-transform: uppercase;
+            font-size: 12px;
+            letter-spacing: 0.5px;
+        }
+        
+        td {
+            padding: 12px 14px;
+            border-bottom: 1px solid #ecf0f1;
+        }
+        
+        tbody tr:hover {
+            background: #f8f9fa;
+        }
+        
+        tbody tr:nth-child(even) {
+            background: #f8f9fa;
+        }
+        
+        ul {
+            margin: 15px 0;
+            padding-left: 0;
+            list-style: none;
+        }
+        
+        li {
+            padding: 8px 0 8px 25px;
+            position: relative;
+            line-height: 1.6;
+        }
+        
+        li:before {
+            content: "→";
+            position: absolute;
+            left: 0;
+            color: #00d084;
+            font-weight: 800;
+            font-size: 16px;
+        }
+        
+        .metric-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin: 25px 0;
+        }
+        
+        .metric-card {
+            background: linear-gradient(135deg, #00d084 0%, #00a86b 100%);
+            padding: 25px;
+            border-radius: 8px;
+            color: white;
+            text-align: center;
+        }
+        
+        .metric-value {
+            font-size: 38px;
+            font-weight: 800;
+            margin-bottom: 8px;
+        }
+        
+        .metric-label {
+            font-size: 12px;
+            opacity: 0.95;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: 600;
+        }
+        
+        .persona-card {
+            background: white;
+            border: 2px solid #00d084;
+            border-radius: 8px;
+            padding: 20px;
+        }
+        
+        .persona-title {
+            font-size: 18px;
+            font-weight: 700;
+            color: #00d084;
+            margin-bottom: 10px;
+        }
+        
+        strong {
+            color: #2c3e50;
+        }
+        
+        .highlight-box strong {
+            color: white;
+        }
+        
+        .divider {
+            margin: 50px 0;
+            border: 0;
+            height: 3px;
+            background: linear-gradient(to right, #00d084, #3498db, #9b59b6);
+        }
+    </style>
+</head>
+<body>
+
+<!-- SLIDE 1: OPENING NARRATIVE -->
+<div class="slide">
+    <div class="slide-number">SLIDE 01</div>
+    <h1>2026: Morocco's Digital Turning Point</h1>
+    
+    <!-- Placeholder for visual storytelling -->
+    <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); height: 300px; border-radius: 10px; display: flex; align-items: center; justify-content: center; margin: 30px 0; color: white; font-size: 24px; font-weight: 700; text-align: center; padding: 40px;">
+        From 50,000 Trained to 150,000 by 2030<br>
+        <span style="font-size: 18px; font-weight: 400; margin-top: 10px; display: block;">Morocco's Youth. Morocco's Future. Morocco's Digital Transformation.</span>
+    </div>
+    
+    <div style="font-size: 16px; line-height: 1.8; color: #2c3e50; margin: 30px 0;">
+        <p style="margin-bottom: 20px;">2025 marked a year of unprecedented Gen Z mobilization across Morocco and globally, from climate activism to digital movements, young people are demanding their seat at the table. In Morocco, this energy converges with a national imperative: <strong>Morocco Digital 2030</strong>, the government's ambition to create <strong>240,000 tech jobs</strong> and position the kingdom as a regional digital hub.</p>
+        
+        <p style="margin-bottom: 20px;">For four years, ALX has been present in Morocco, engaging this generation through its tech education programs. Since ALX launched its continental tech education initiative in 2021, Morocco has emerged as one of the strongest markets, with <strong>30,000 learners trained by 2023</strong> and an expected <strong>50,000 by end of 2025</strong>. We've listened to parents worried about university costs, engaged students seeking alternatives to traditional education, supported job seekers navigating economic uncertainty, and achieved an <strong>85% employment rate</strong> that proves the model works.</p>
+        
+        <p style="margin-bottom: 20px;"><strong>Now, we stand at an inflection point.</strong> Morocco needs <strong>40,000 new tech professionals annually</strong> to meet its 2030 goal. Traditional pathways produce <strong>14,000</strong>. The gap is widening. Youth unemployment persists. Talent migrates abroad.</p>
+    </div>
+    
+    <div class="highlight-box" style="margin: 30px 0;">
+        <strong>2026 is our proof-of-concept year.</strong> By scaling from 11,500 to 15,000 enrollments (a 30% growth) we demonstrate that ALX Morocco can sustainably deliver 20,000+ enrollments annually from 2027-2030. This isn't just about hitting a number. It's about proving a model that can help close Morocco's digital skills gap, keep talent local, and turn youth energy into economic opportunity.
+    </div>
+    
+    <div style="margin-top: 40px;">
+        <h2>Three Strategic Pillars</h2>
+        <div class="three-column">
+            <div class="box">
+                <h3>1. National Alignment</h3>
+                <ul>
+                    <li>Morocco Digital 2030: 240,000 tech jobs needed</li>
+                    <li>Current gap: 26,000 jobs/year shortfall</li>
+                    <li>ALX contribution: 90,000 jobs by 2030 (37.5% of goal)</li>
+                </ul>
+            </div>
+            
+            <div class="box blue">
+                <h3>2. Gen Z Engagement</h3>
+                <ul>
+                    <li>Digital natives: 90.7% internet penetration</li>
+                    <li>Mobile-first: 21M WhatsApp, 12.4M TikTok users</li>
+                    <li>Economic urgency: Youth unemployment, high BAC competition</li>
+                </ul>
+            </div>
+            
+            <div class="box purple">
+                <h3>3. 5th Anniversary Momentum</h3>
+                <ul>
+                    <li>2021-2026: 5 years of ALX tech education programs across Africa</li>
+                    <li>Morocco's achievement: 50,000 trained by 2025, 85% employed</li>
+                    <li>2026: National Road Trip, Gala, ALX Morocco TV launch</li>
+                    <li>Visibility engine: PR + multi-platform content strategy</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    
+    <div class="box orange" style="margin-top: 30px;">
+        <strong>What's at stake:</strong> Morocco's youth are ready. The government has set the ambition. ALX has built trust over four years. 2026 is the year we scale that trust into national impact, proving we can be a cornerstone solution for Morocco's digital transformation, not just a participant.
+    </div>
+</div>
+
+<hr class="divider">
+
+<!-- SLIDE 2: ACHIEVEMENT + AMBITION -->
+<div class="slide">
+    <div class="slide-number">SLIDE 02</div>
+    <h1>The Narrative: Achievement + National Ambition</h1>
+    
+    <div class="highlight-box">
+        <strong>Q4 2025 / Q1 2026 PR Announcement:</strong>
+        <br><br>
+        "2026 marks the 5th anniversary of ALX's tech education programs, launched in 2021 across the African continent. In Morocco, this milestone is celebrated with remarkable achievement: 50,000 learners trained by end of 2025, with 85% employed within 6 months. Building on this success, ALX Morocco announces its ambition for 2026-2030: Scale to 150,000 learners by 2030, contributing 90,000 jobs (37.5% of Morocco Digital 2030's target of 240,000 tech jobs). This positions ALX Morocco as a cornerstone partner in the kingdom's digital transformation."
+    </div>
+    
+    <h2>Why This Positioning Works</h2>
+    
+    <table>
+        <thead>
+            <tr>
+                <th>Element</th>
+                <th>Strategic Value</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>Celebrates past</strong></td>
+                <td>50,000 = Media ready, proven track record, not just promise</td>
+            </tr>
+            <tr>
+                <td><strong>National contribution</strong></td>
+                <td>90,000 jobs = 37.5% of Morocco Digital 2030 goal. ALX positioned as major national solution, not just a participant.</td>
+            </tr>
+            <tr>
+                <td><strong>Ambitious but grounded</strong></td>
+                <td>150,000 by 2030 = 3× growth in 5 years (vs 50K in first 4 years). Achievable with 5th anniversary momentum and national visibility strategy.</td>
+            </tr>
+            <tr>
+                <td><strong>Government alignment</strong></td>
+                <td>Direct support for Morocco Digital 2030 = credibility, partnership potential, stakeholder buy-in</td>
+            </tr>
+            <tr>
+                <td><strong>Continental context</strong></td>
+                <td>Morocco delivering 5% of ALX Africa's 3M goal (vs 2.7% demographic weight) = excellence narrative, regional hub positioning</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+<hr class="divider">
+
+<!-- SLIDE 3: 2026 STRATEGIC FOUNDATION -->
+<div class="slide">
+    <div class="slide-number">SLIDE 03</div>
+    <h1>2026 Strategic Foundation</h1>
+    
+    <div class="highlight-box">
+        <strong>Celebrate 50,000 achieved</strong>
+        <br>↓<br>
+        <strong>Announce 150,000 by 2030 continental ambition</strong>
+        <br>↓<br>
+        <strong>Execute foundational tactics</strong> (road trip, events, ALX TV, PR, 5×5 Challenge, lead gen focus) to deliver 30% growth in 2026
+        <br>↓<br>
+        <strong>= Proof of concept</strong> for 20,000/year pace needed 2027-2030
+        <br><br>
+        This isn't just Morocco growth, it's positioning Morocco as ALX Africa's flagship operation.
+    </div>
+</div>
+
+<hr class="divider">
+
+<!-- SLIDE 4: MARKET OPPORTUNITY DASHBOARD -->
+<div class="slide">
+    <div class="slide-number">SLIDE 04</div>
+    <h1>Market Opportunity Dashboard</h1>
+    
+    <div class="two-column">
+        <div>
+            <h2>Market Sizing (SOM Framework)</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Market Layer</th>
+                        <th>Size</th>
+                        <th>Description</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>TAM</strong></td>
+                        <td>~19M</td>
+                        <td>Youth ages 18-35 in Morocco</td>
+                    </tr>
+                    <tr>
+                        <td><strong>SAM</strong></td>
+                        <td>~5M</td>
+                        <td>With internet + digital literacy</td>
+                    </tr>
+                    <tr>
+                        <td><strong>SOM</strong></td>
+                        <td>~500K</td>
+                        <td>Tech-interested, can commit</td>
+                    </tr>
+                    <tr style="background: #e8f5e9;">
+                        <td><strong>2026 Target</strong></td>
+                        <td><strong>~15,000</strong></td>
+                        <td><strong>2% SOM penetration (conservative)</strong></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        
+        <div>
+            <h2>Key Demographics</h2>
+            <div class="box">
+                <h3>Youth Population</h3>
+                <ul>
+                    <li>50%+ under 35 years (~19M)</li>
+                    <li>56% of 18-35 have post-secondary education</li>
+                    <li>37.7% youth unemployment (15-24)</li>
+                    <li>26.7% university graduate unemployment</li>
+                </ul>
+            </div>
+            
+            <div class="box blue">
+                <h3>Digital Behavior</h3>
+                <ul>
+                    <li>90.7% internet penetration (#1 Africa)</li>
+                    <li>34.5M internet users (95% mobile)</li>
+                    <li>Average 3.5 hours/day on social media</li>
+                    <li>Mobile-first = critical for strategy</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+<hr class="divider">
+
+<!-- SLIDE 5: HOOTSUITE 2025 INSIGHTS -->
+<div class="slide">
+    <div class="slide-number">SLIDE 05</div>
+    <h1>Key Insights: How Moroccans Use Digital (2025 Data)</h1>
+    
+    <p style="margin-bottom: 25px; font-size: 15px; color: #7f8c8d;"><strong>Source:</strong> Hootsuite Digital Morocco 2025 Report - Comprehensive analysis of internet, mobile, and social media usage patterns</p>
+    
+    <table>
+        <thead>
+            <tr>
+                <th>Platform / Metric</th>
+                <th>Users / Value</th>
+                <th>Strategic Insight for ALX</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>Internet Users</strong></td>
+                <td>34.5M (95% mobile)</td>
+                <td>Mobile-optimized content critical</td>
+            </tr>
+            <tr>
+                <td><strong>Social Media Users</strong></td>
+                <td>21.3M</td>
+                <td>62% of population reachable via social</td>
+            </tr>
+            <tr>
+                <td><strong>Facebook</strong></td>
+                <td>20.55M</td>
+                <td>Largest platform, all demographics</td>
+            </tr>
+            <tr>
+                <td><strong>Instagram</strong></td>
+                <td>11.9M</td>
+                <td>Youth (18-35) heavy usage</td>
+            </tr>
+            <tr>
+                <td><strong>TikTok (18+)</strong></td>
+                <td>12.41M (75% daily active)</td>
+                <td>Highest engagement, youngest demo</td>
+            </tr>
+            <tr>
+                <td><strong>LinkedIn</strong></td>
+                <td>4.9M</td>
+                <td>Professional segment, educated audience</td>
+            </tr>
+            <tr style="background: #e8f5e9;">
+                <td><strong>WhatsApp</strong></td>
+                <td><strong>21M (95% daily active)</strong></td>
+                <td><strong>Morocco's #1 platform - critical for strategy</strong></td>
+            </tr>
+        </tbody>
+    </table>
+    
+    <div class="highlight-box">
+        <strong>Key Takeaway:</strong> WhatsApp (21M users, 95% daily) + mobile-first behavior (95%) = ALX must prioritize mobile-optimized content and WhatsApp-centric community engagement
+    </div>
+</div>
+
+<hr class="divider">
+
+<!-- SLIDE 6: TARGET PERSONAS -->
+<div class="slide">
+    <div class="slide-number">SLIDE 06</div>
+    <h1>Target Personas</h1>
+    
+    <div class="two-column" style="margin-bottom: 20px;">
+        <div class="persona-card">
+            <div class="persona-title">Persona 1: BAC Graduate & Parents</div>
+            <p><strong>Age:</strong> 18-20 (learner) / 40-60 (parent decision-maker)</p>
+            <p><strong>Context:</strong> Just completed high school, considering university options</p>
+            <p><strong>Pain Point:</strong> International university = 500K+ MAD impossible; local universities overcrowded</p>
+            <p><strong>Motivation:</strong> Access international scholarships (Morehouse, ALU) + professional skills safety net</p>
+            <p><strong>Program Fit:</strong> Pathway Foundations (100%)</p>
+        </div>
+        
+        <div class="persona-card">
+            <div class="persona-title">Persona 2: University Student</div>
+            <p><strong>Age:</strong> 20-28</p>
+            <p><strong>Context:</strong> Current L2/L3/M1 student or recent grad (last 2 years)</p>
+            <p><strong>Pain Point:</strong> "University teaches theory. Employers want practical skills." Degree alone won't differentiate</p>
+            <p><strong>Motivation:</strong> Double certification (university degree + ALX/Holberton), real projects for portfolio, job offers before graduation</p>
+            <p><strong>Program Fit:</strong> Data Analytics (50%), Software Engineering (35%), AiCE (10%)</p>
+        </div>
+    </div>
+    
+    <div class="two-column" style="margin-bottom: 20px;">
+        <div class="persona-card">
+            <div class="persona-title">Persona 3: Career Pivoting Professional</div>
+            <p><strong>Age:</strong> 28-38</p>
+            <p><strong>Context:</strong> Currently working (call center, BPO, admin, tourism) earning 10-15K MAD/month (stagnant)</p>
+            <p><strong>Pain Point:</strong> Salary ceiling reached, industry declining/automating, fear of job obsolescence</p>
+            <p><strong>Motivation:</strong> Career security in future-proof tech sector, salary increase (12K → 20K+ MAD), work-life balance (remote work)</p>
+            <p><strong>Program Fit:</strong> Data Analytics (75%), Cloud AWS (15%), AiCE (10%)</p>
+        </div>
+        
+        <div class="persona-card">
+            <div class="persona-title">Persona 4: Self-Taught Tech Curious</div>
+            <p><strong>Age:</strong> 22-32</p>
+            <p><strong>Context:</strong> Self-taught via YouTube/Coursera/Udemy, some coding ability but gaps, no formal certification</p>
+            <p><strong>Pain Point:</strong> "I know Python but HR won't interview without certification." Impostor syndrome despite real skills</p>
+            <p><strong>Motivation:</strong> Legitimacy via AWS/Holberton certification, structured path to fill knowledge gaps, community (85,000+ ALX alumni)</p>
+            <p><strong>Program Fit:</strong> Software Engineering (55%), Cloud AWS (30%), Data Analytics (10%)</p>
+        </div>
+    </div>
+</div>
+
+<hr class="divider">
+
+<!-- SLIDE 7: PERCEIVED BARRIERS -->
+<div class="slide">
+    <div class="slide-number">SLIDE 07</div>
+    <h1>Perceived Barriers & Marketing Solutions</h1>
+    
+    <table>
+        <thead>
+            <tr>
+                <th>Barrier</th>
+                <th>Perception</th>
+                <th>Reality / Solution</th>
+                <th>Marketing Response</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>English Language</strong></td>
+                <td>"Programs in English - I don't speak well enough"</td>
+                <td>
+                    • Beginner (50-60%): Use translation tools (Google Translate, DeepL, ChatGPT)<br>
+                    • Intermediate (30-35%): Plain English sufficient, learn natively<br>
+                    • Proficient (10-15%): Access international opportunities
+                </td>
+                <td>FAQ: "No perfect English needed. Translation tools provided. English improves while learning."</td>
+            </tr>
+            <tr>
+                <td><strong>Time Management</strong></td>
+                <td>"I'm overwhelmed with work/university - no time for tech training"</td>
+                <td>
+                    • University students: 10-15 hrs/week (self-paced, flexible)<br>
+                    • Professionals: 13-15 hrs/week (evenings + weekends)<br>
+                    • Job seekers: 25-30 hrs/week (accelerated)
+                </td>
+                <td>Campaign: "2 hours/day. 9 months. New career. ALX fits YOUR schedule."</td>
+            </tr>
+            <tr>
+                <td><strong>Program Choice</strong></td>
+                <td>"I don't know which program is right for me"</td>
+                <td>
+                    • Program comparison quiz (5 min, personalized recommendation)<br>
+                    • "Day in the Life" video series (6 programs)<br>
+                    • Live Q&A webinars (monthly)<br>
+                    • 1-on-1 orientation calls
+                </td>
+                <td>Landing page: "Not sure? Take our 5-min quiz. Watch Day in Life videos. Try AiCE free 2 weeks."</td>
+            </tr>
+            <tr>
+                <td><strong>Cost Concern</strong></td>
+                <td>"Can I afford tech education?"</td>
+                <td>$5/month = accessible vs 40K MAD bootcamps or 500K+ MAD international university. Mastercard Foundation sponsorship covers true cost.</td>
+                <td>Hero message: "$5/month. 85% employed in 6 months. Education shouldn't bankrupt you."</td>
+            </tr>
+            <tr>
+                <td><strong>Skepticism</strong></td>
+                <td>"Is this real? Will I actually get a job?"</td>
+                <td>85% employment rate (documented), 50,000 trained (proven track record), 5 years operations (not startup), The ROOM job platform</td>
+                <td>Proof points: Alumni testimonials, salary data (20K+ MAD avg), employer partnerships (OCP, Capgemini)</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+<hr class="divider">
+
+<!-- SLIDE 8: COMPETITIVE BENCHMARK -->
+<div class="slide">
+    <div class="slide-number">SLIDE 08</div>
+    <h1>Competitive Benchmark & Value Proposition</h1>
+    
+    <table>
+        <thead>
+            <tr>
+                <th>Provider</th>
+                <th>Model</th>
+                <th>Price</th>
+                <th>Unique Strengths</th>
+                <th>ALX Differentiation</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>ALX Morocco</strong></td>
+                <td>Tech bootcamps + university pathway</td>
+                <td>$5/month</td>
+                <td>85% employment, Pathway Foundations (unique), Pan-African network (85K alumni), Mastercard Foundation backing</td>
+                <td>-</td>
+            </tr>
+            <tr>
+                <td><strong>Traditional Universities</strong></td>
+                <td>3-5 year degrees</td>
+                <td>Free public / 50-500K MAD private</td>
+                <td>Accredited degrees, established reputation, research opportunities</td>
+                <td><strong>ALX:</strong> 9 months vs 3-5 years, 85% employed vs 73% grads, practical skills vs theory. OR complement: do ALX while at university.</td>
+            </tr>
+            <tr>
+                <td><strong>Private Int'l Schools</strong></td>
+                <td>2-3 year programs</td>
+                <td>200-500K MAD</td>
+                <td>International accreditation, strong networks, study abroad options</td>
+                <td><strong>ALX:</strong> 1,000× cheaper ($40 vs 200K MAD). Same international recognition (Holberton, AWS certs). Pathway gives scholarship access.</td>
+            </tr>
+            <tr>
+                <td><strong>GOMYCODE</strong></td>
+                <td>Paid bootcamps (part/full-time)</td>
+                <td>15-40K MAD</td>
+                <td>French instruction, physical classrooms (Casablanca, Rabat), structured curriculum</td>
+                <td><strong>ALX:</strong> 300× cheaper ($40 vs 40K MAD). Pathway option (GOMYCODE doesn't have). Pan-African alumni network. Mastercard Foundation = sustainability.</td>
+            </tr>
+            <tr>
+                <td><strong>1337 (42 Network)</strong></td>
+                <td>Free peer-to-peer coding school</td>
+                <td>0 MAD</td>
+                <td>Completely free, prestigious brand, peer learning model, selective admission</td>
+                <td><strong>ALX:</strong> Structured mentorship (not just peers). Multiple programs (Pathway, Data Analytics - not just Software Eng). 85% employment rate documented. Open access ($5 not free, but inclusive).</td>
+            </tr>
+        </tbody>
+    </table>
+    
+    <h2>ALX Positioning Statement</h2>
+    <div class="highlight-box">
+        <strong>For Moroccan youth aged 18-35 seeking career-ready tech education and employment outcomes,</strong> ALX Morocco is the most accessible, outcomes-focused tech education platform that delivers 85% employment within 6 months at $5/month, combining affordability, proven results, and unique pathways (international university scholarships via Pathway Foundations) unavailable from traditional universities, expensive private schools, or peer-only free alternatives.
+    </div>
+</div>
+
+<hr class="divider">
+
+<!-- SLIDE 9: PROGRAMS PRIORITIZATION FRAMEWORK -->
+<div class="slide">
+    <div class="slide-number">SLIDE 09</div>
+    <h1>Programs Prioritization Framework</h1>
+    
+    <div class="highlight-box">
+        <strong>Strategic Rationale:</strong> We prioritize Pathway + Digital Foundations (Tier 1) because they address the largest, most underserved markets with unique value propositions. Technical programs (Tier 2-3) deliver employment outcomes that validate our 85% placement claim. This mix balances volume enrollment (Tier 1) with quality outcomes (Tier 2-3), creating sustainable growth while maintaining our employment rate promise.
+    </div>
+    
+    <table>
+        <thead>
+            <tr>
+                <th>Tier</th>
+                <th>Programs</th>
+                <th>% Mix</th>
+                <th>Strategic Role</th>
+                <th>Key Metrics</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr style="background: #e8f5e9;">
+                <td><strong>Tier 1</strong><br>(Volume)</td>
+                <td>
+                    <strong>Pathway Foundations</strong><br>
+                    <strong>Digital Foundations FREE</strong>
+                </td>
+                <td><strong>55%</strong><br>(30% + 25%)</td>
+                <td>
+                    • Capture largest addressable markets<br>
+                    • Remove all barriers (FREE for Digital Foundations)<br>
+                    • Create enrollment momentum<br>
+                    • Gateway to Tier 2-3 programs
+                </td>
+                <td>
+                    • Pathway: 250K BAC grads/year (largest pool)<br>
+                    • Digital Foundations: 30-40% convert to paid programs<br>
+                    • Combined volume = 55% of annual target
+                </td>
+            </tr>
+            <tr>
+                <td><strong>Tier 2</strong><br>(Value)</td>
+                <td>
+                    <strong>AiCE</strong><br>
+                    <strong>Data Analytics</strong>
+                </td>
+                <td><strong>35%</strong><br>(20% + 15%)</td>
+                <td>
+                    • AI era relevance (AiCE = timely lead magnet)<br>
+                    • Morocco Digital 2030 alignment (Data Analytics)<br>
+                    • Accessible technical training (no coding prerequisite for DA)<br>
+                    • Strong employment outcomes
+                </td>
+                <td>
+                    • AiCE: 6 weeks, 25-30% upsell to longer programs<br>
+                    • Data Analytics: 6-9 months, 17-20K MAD avg salary<br>
+                    • Fast ROI = conversion engine
+                </td>
+            </tr>
+            <tr>
+                <td><strong>Tier 3</strong><br>(Premium)</td>
+                <td>
+                    <strong>Software Engineering</strong>
+                </td>
+                <td><strong>10%</strong></td>
+                <td>
+                    • Highest salaries (20-25K MAD/month)<br>
+                    • Holberton certification (international recognition)<br>
+                    • Remote work opportunities (global companies)<br>
+                    • Premium tier validates quality of ALX programs
+                </td>
+                <td>
+                    • 12-month program (longest commitment)<br>
+                    • Best success stories for PR<br>
+                    • Entrepreneurship path (build apps/startups)
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+<hr class="divider">
+
+<!-- SLIDE 10: PROGRAM TIERS DETAIL -->
+<div class="slide">
+    <div class="slide-number">SLIDE 10</div>
+    <h1>Program Tiers: Volume vs Value Strategy</h1>
+    
+    <div class="two-column">
+        <div>
+            <h2>Tier 1 Programs (55% of Mix)</h2>
+            <h3>Pathway + Digital Foundations FREE</h3>
+            
+            <div class="box">
+                <strong>Volume Strategy:</strong>
+                <ul>
+                    <li>Pathway captures largest addressable market (250K BAC grads annually)</li>
+                    <li>Digital Foundations removes all friction (FREE = zero objection)</li>
+                    <li>Both create enrollment momentum</li>
+                    <li>Combined = 55% of annual target</li>
+                </ul>
+            </div>
+            
+            <div class="box blue">
+                <strong>Differentiation:</strong>
+                <ul>
+                    <li>Pathway = unique offering (no competitor has university pathway angle)</li>
+                    <li>Digital Foundations = conversion engine (free trial → paid upsell)</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div>
+            <h2>Tier 2-3 Programs (45% of Mix)</h2>
+            <h3>AiCE + Data Analytics + Software Engineering</h3>
+            
+            <div class="box purple">
+                <strong>Value Strategy:</strong>
+                <ul>
+                    <li>Technical programs = employment outcomes (85% placement)</li>
+                    <li>AiCE = timely lead magnet (AI hype + short commitment)</li>
+                    <li>Data Analytics = Morocco Digital 2030 alignment</li>
+                    <li>Software Engineering = premium tier (highest salaries)</li>
+                </ul>
+            </div>
+            
+            <div class="box orange">
+                <strong>Balance:</strong>
+                <ul>
+                    <li>Tier 1 = volume (55%)</li>
+                    <li>Tier 2-3 = margin + outcomes (45%)</li>
+                    <li>Together = sustainable growth model</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+<hr class="divider">
+
+<!-- SLIDE 11: 5TH ANNIVERSARY OVERVIEW -->
+<div class="slide">
+    <div class="slide-number">SLIDE 11</div>
+    <h1>5th Anniversary: Multi-Channel Activation</h1>
+    
+    <div class="metric-grid">
+        <div class="metric-card">
+            <div class="metric-value">PR</div>
+            <div class="metric-label">Media Relations & Press Coverage</div>
+        </div>
+        <div class="metric-card" style="background: linear-gradient(135deg, #3498db 0%, #2980b9 100%);">
+            <div class="metric-value">Road Trip</div>
+            <div class="metric-label">6 Cities: Tangier to Laayoune</div>
+        </div>
+        <div class="metric-card" style="background: linear-gradient(135deg, #9b59b6 0%, #8e44ad 100%);">
+            <div class="metric-value">Gala</div>
+            <div class="metric-label">National Celebration Event</div>
+        </div>
+        <div class="metric-card" style="background: linear-gradient(135deg, #f39c12 0%, #e67e22 100%);">
+            <div class="metric-value">ALX TV</div>
+            <div class="metric-label">Content Hub & Distribution</div>
+        </div>
+    </div>
+    
+    <h2>Strategic Sequencing</h2>
+    
+    <table>
+        <thead>
+            <tr>
+                <th>Phase</th>
+                <th>Timing</th>
+                <th>Activity</th>
+                <th>Objective</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>Phase 1: Announce</strong></td>
+                <td>Q1 2026 (Jan-Mar)</td>
+                <td>PR announcement: 50K → 150K ambition + Road Trip announcement</td>
+                <td>Build anticipation, media coverage, national conversation</td>
+            </tr>
+            <tr>
+                <td><strong>Phase 2: Execute</strong></td>
+                <td>Q2 2026 (Apr-Jun)</td>
+                <td>Road Trip (6 cities, 6 weeks, 6,000+ conversations)</td>
+                <td>On-ground engagement, local media coverage, enrollment generation</td>
+            </tr>
+            <tr>
+                <td><strong>Phase 3: Celebrate</strong></td>
+                <td>Q2 2026 (Late June)</td>
+                <td>5th Anniversary Gala (post-Road Trip finale)</td>
+                <td>National celebration, stakeholder engagement, PR foundation</td>
+            </tr>
+            <tr>
+                <td><strong>Phase 4: Amplify</strong></td>
+                <td>Q2-Q4 2026</td>
+                <td>ALX Morocco TV content repurposing across all platforms</td>
+                <td>Sustained visibility, multi-platform reach, SEO/GEO optimization</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+<hr class="divider">
+
+<!-- SLIDE 12: PR STRATEGY -->
+<div class="slide">
+    <div class="slide-number">SLIDE 12</div>
+    <h1>PR & Media Strategy</h1>
+    
+    <div class="highlight-box">
+        <strong>Challenge:</strong> MAP issues press releases, but media outlets prioritize advertisers. Paid placements guarantee coverage while maintaining editorial credibility. Goal: Secure strategic interviews and quality organic coverage.
+        <br><br>
+        <strong>Approach:</strong> ONG partnership rates + strategic timing around press releases = maximum earned + paid media synergy.
+    </div>
+    
+    <h2>Content Timing (Synergy with PR Efforts)</h2>
+    
+    <table>
+        <thead>
+            <tr>
+                <th>Quarter</th>
+                <th>Campaign Theme</th>
+                <th>Key Outlets</th>
+                <th>Content Type</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>Q1</strong></td>
+                <td>5th Anniversary Launch</td>
+                <td>Hespress, Al3omk, TelQuel</td>
+                <td>
+                    • Press release: "50,000 Trained, 85% Employed"<br>
+                    • Long-form investigative: "Inside Morocco's Tech Revolution"<br>
+                    • Country Director interview
+                </td>
+            </tr>
+            <tr>
+                <td><strong>Q2</strong></td>
+                <td>Road Trip Announcement</td>
+                <td>We Love Buzz, Lalla Moulati, Regional media</td>
+                <td>
+                    • Press release: "ALX Takes Tech on the Road"<br>
+                    • Parent-focused: "Free University Prep for Your Child"<br>
+                    • City-by-city regional coverage
+                </td>
+            </tr>
+            <tr>
+                <td><strong>Q2</strong></td>
+                <td>Post-Gala Coverage</td>
+                <td>Media24, 2M TV, Medi1 Radio</td>
+                <td>
+                    • Event recap with photo gallery<br>
+                    • TV segment: "5th Anniversary Celebration"<br>
+                    • Economic impact report
+                </td>
+            </tr>
+            <tr>
+                <td><strong>Q3</strong></td>
+                <td>Summertime Campaign</td>
+                <td>Digital outlets, TikTok, Instagram</td>
+                <td>
+                    • "Don't Waste Summer" youth campaign<br>
+                    • Alumni success stories<br>
+                    • Back-to-school prep messaging
+                </td>
+            </tr>
+            <tr>
+                <td><strong>Q4</strong></td>
+                <td>Year-End Roundup</td>
+                <td>Al3omk, Hespress, Business press</td>
+                <td>
+                    • Press release: "2026 Year in Review"<br>
+                    • Long-form: "How ALX Scaled in 2026"<br>
+                    • 2027 outlook + continental narrative
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    
+    <h2>Target Media Outlets</h2>
+    
+    <div class="three-column">
+        <div class="box">
+            <strong>Mass Market</strong>
+            <ul>
+                <li>Hespress (15M+ monthly)</li>
+                <li>We Love Buzz (8M+)</li>
+                <li>2M TV, Medi1 Radio</li>
+            </ul>
+        </div>
+        <div class="box blue">
+            <strong>Business/Tech</strong>
+            <ul>
+                <li>Al3omk (investigative)</li>
+                <li>Media24 (economics)</li>
+                <li>TelQuel (thought leadership)</li>
+            </ul>
+        </div>
+        <div class="box purple">
+            <strong>Niche/Parents</strong>
+            <ul>
+                <li>Lalla Moulati (family)</li>
+                <li>Education-focused outlets</li>
+                <li>Regional press per city</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<hr class="divider">
+
+<!-- SLIDE 13: ROAD TRIP -->
+<div class="slide">
+    <div class="slide-number">SLIDE 13</div>
+    <h1>Road Trip: 6 Cities, Tangier to Laayoune</h1>
+    
+    <div class="highlight-box">
+        <strong>"6 Cities, 6 Weeks, 6,000+ Conversations"</strong> (April-June 2026)
+        <br><br>
+        <strong>Cities:</strong> Casablanca, Rabat, Marrakech, Tangier, Fès, Laayoune
+    </div>
+    
+    <h2>Why Laayoune?</h2>
+    <div class="box">
+        <strong>Strategic Rationale:</strong> Going south to establish a national anchor, celebrating Morocco's territorial unity while demonstrating comprehensive reach beyond coastal cities.
+    </div>
+    
+    <h2>Target Audiences per Stop</h2>
+    
+    <table>
+        <thead>
+            <tr>
+                <th>Audience</th>
+                <th>Focus Program</th>
+                <th>Key Message</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>High School BAC Students</strong></td>
+                <td>Pathway Foundations</td>
+                <td>University prep + international scholarship access for $40 total</td>
+            </tr>
+            <tr>
+                <td><strong>University Students</strong></td>
+                <td>Data Analytics, Software Engineering</td>
+                <td>Complement your degree with practical tech skills, double certification</td>
+            </tr>
+            <tr>
+                <td><strong>Job Seekers</strong></td>
+                <td>Data Analytics</td>
+                <td>Fast ROI (9 months to employment), 85% placement rate</td>
+            </tr>
+            <tr>
+                <td><strong>Young Professionals</strong></td>
+                <td>Data Analytics, AiCE</td>
+                <td>Career pivot stories, salary increase potential (12K → 20K+ MAD)</td>
+            </tr>
+        </tbody>
+    </table>
+    
+    <div class="box orange">
+        <strong>Expected Impact:</strong> 6,000+ direct conversations → 800-1,000 enrollments + significant regional media coverage (each city = local press, radio, social media buzz)
+    </div>
+</div>
+
+<hr class="divider">
+
+<!-- SLIDE 14: GALA EVENT -->
+<div class="slide">
+    <div class="slide-number">SLIDE 14</div>
+    <h1>5th Anniversary Gala Event</h1>
+    
+    <div class="highlight-box">
+        <strong>Timing:</strong> Post-Road Trip Finale (Late June 2026)
+        <br><br>
+        <strong>Concept:</strong> Road trip (April-June) builds momentum → Gala celebrates impact + generates national media coverage → Pre-summer campaign capitalizes on visibility
+    </div>
+    
+    <h2>Event Structure</h2>
+    
+    <div class="two-column">
+        <div>
+            <h3>Attendees (500 Total)</h3>
+            <table>
+                <tbody>
+                    <tr>
+                        <td><strong>Alumni</strong></td>
+                        <td>250 (road trip participants, recent grads, success stories)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Current Learners</strong></td>
+                        <td>100 (community celebration)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Media</strong></td>
+                        <td>30 (national + regional outlets, guaranteed coverage)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Corporate Partners</strong></td>
+                        <td>30 (OCP, Capgemini, Maroc Telecom, hiring commitments)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Government Officials</strong></td>
+                        <td>20 (Ministry Digital Transition, ANAPEC, Morocco Digital 2030)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Parents & Prospects</strong></td>
+                        <td>70 (word-of-mouth amplification)</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        
+        <div>
+            <h3>Program (3 Hours)</h3>
+            <ul>
+                <li><strong>6:00pm-6:30pm:</strong> Welcome reception</li>
+                <li><strong>6:30pm-7:00pm:</strong> Country Director keynote: "5 Years, 6 Cities, 6,000 Conversations"</li>
+                <li><strong>7:00pm-7:20pm:</strong> Road trip documentary screening</li>
+                <li><strong>7:20pm-8:00pm:</strong> Alumni panel: "From Road Trip to Employed"</li>
+                <li><strong>8:00pm-8:10pm:</strong> Mastercard Foundation video message</li>
+                <li><strong>8:10pm-8:30pm:</strong> 5×5 Referral Challenge winners announced</li>
+                <li><strong>8:30pm-9:00pm:</strong> Networking + celebration</li>
+            </ul>
+        </div>
+    </div>
+    
+    <h2>Strategic Value</h2>
+    
+    <div class="three-column">
+        <div class="box">
+            <strong>PR Foundation</strong>
+            <ul>
+                <li>10-15M media impressions</li>
+                <li>20+ outlets covering</li>
+                <li>National TV/radio segments</li>
+                <li>Viral social content</li>
+            </ul>
+        </div>
+        <div class="box blue">
+            <strong>Stakeholder Alignment</strong>
+            <ul>
+                <li>Government recognition</li>
+                <li>Corporate partnerships</li>
+                <li>Mastercard Foundation visibility</li>
+                <li>Alumni network celebration</li>
+            </ul>
+        </div>
+        <div class="box purple">
+            <strong>Enrollment Impact</strong>
+            <ul>
+                <li>300-500 direct applications</li>
+                <li>Pre-summer campaign launch</li>
+                <li>Word-of-mouth amplification</li>
+                <li>Media coverage = sustained visibility</li>
+            </ul>
+        </div>
+    </div>
+    
+    <p style="margin-top: 25px;"><strong>Note:</strong> Gala is budgeted separately from marketing (operations/events budget), not included in marketing channel allocation</p>
+</div>
+
+<hr class="divider">
+
+<!-- SLIDE 15: ALX MOROCCO TV -->
+<div class="slide">
+    <div class="slide-number">SLIDE 15</div>
+    <h1>ALX Morocco TV</h1>
+    
+    <div class="highlight-box">
+        <strong>Concept:</strong> Centralized content hub (YouTube-based) serving as the primary source for all video content, enabling multi-platform repurposing across TikTok, Instagram Reels, Facebook, LinkedIn, and organic search.
+    </div>
+    
+    <h2>Content Pillars</h2>
+    
+    <table>
+        <thead>
+            <tr>
+                <th>Content Type</th>
+                <th>Format</th>
+                <th>Frequency</th>
+                <th>Distribution Strategy</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>Podcast Series</strong></td>
+                <td>30-45 min audio + video</td>
+                <td>Monthly (12 episodes/year)</td>
+                <td>
+                    YouTube (full), Spotify/Apple Podcasts (audio), LinkedIn (clips), Blog (transcripts)
+                </td>
+            </tr>
+            <tr>
+                <td><strong>Alumni Success Stories</strong></td>
+                <td>5-7 min documentary-style</td>
+                <td>Bi-weekly (24 videos/year)</td>
+                <td>
+                    YouTube (full), Instagram Reels (30-60s clips), TikTok (highlights), Facebook (native video)
+                </td>
+            </tr>
+            <tr>
+                <td><strong>"Day in the Life" Series</strong></td>
+                <td>3-5 min program showcases</td>
+                <td>Quarterly per program (20+ videos/year)</td>
+                <td>
+                    YouTube (full), TikTok (viral potential), Instagram (Stories + Reels), Landing pages (embedded)
+                </td>
+            </tr>
+            <tr>
+                <td><strong>Road Trip Documentary</strong></td>
+                <td>15-20 min full journey + 6 city shorts</td>
+                <td>One-time (Q2 2026)</td>
+                <td>
+                    YouTube (full), Gala screening, Regional TV, Social media (city-specific clips)
+                </td>
+            </tr>
+            <tr>
+                <td><strong>Parent Testimonials (UGC)</strong></td>
+                <td>1-2 min vertical format (Darija)</td>
+                <td>Ongoing (36 videos/year)</td>
+                <td>
+                    WhatsApp (direct share), Instagram Stories, TikTok, Facebook parent groups
+                </td>
+            </tr>
+            <tr>
+                <td><strong>Hub Vlogs</strong></td>
+                <td>2-4 min behind-the-scenes</td>
+                <td>Weekly (52 videos/year)</td>
+                <td>
+                    YouTube Shorts, Instagram Reels, TikTok (organic), Community WhatsApp groups
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    
+    <h2>Multi-Platform Repurposing Engine</h2>
+    
+    <div class="three-column">
+        <div class="box">
+            <strong>SEO/GEO Value</strong>
+            <ul>
+                <li>YouTube = Google indexing</li>
+                <li>Video transcripts = blog content</li>
+                <li>Schema markup = rich results</li>
+                <li>Local SEO: "formation tech Maroc", "bourse université Maroc"</li>
+            </ul>
+        </div>
+        <div class="box blue">
+            <strong>Social Amplification</strong>
+            <ul>
+                <li>TikTok: 60-90s viral clips</li>
+                <li>Instagram: Stories, Reels, IGTV</li>
+                <li>Facebook: Native video tab</li>
+                <li>LinkedIn: Thought leadership clips</li>
+            </ul>
+        </div>
+        <div class="box purple">
+            <strong>Community Distribution</strong>
+            <ul>
+                <li>WhatsApp: UGC parent videos</li>
+                <li>Alumni network shares</li>
+                <li>Campus ambassador toolkits</li>
+                <li>Email marketing embeds</li>
+            </ul>
+        </div>
+    </div>
+    
+    <div class="box orange" style="margin-top: 25px;">
+        <strong>Production Model:</strong> DIY/Freelancer hybrid. Smartphone + freelance editors (2,500-3,000 MAD/video for polished content). Authentic > Overproduced. Focus: storytelling, not production value.
+    </div>
+</div>
+
+<hr class="divider">
+
+<!-- SLIDE 16: GROWTH HACKING TACTICS -->
+<div class="slide">
+    <div class="slide-number">SLIDE 16</div>
+    <h1>Growth Hacking Tactics</h1>
+    
+    <table>
+        <thead>
+            <tr>
+                <th>Tactic</th>
+                <th>Mechanism</th>
+                <th>Rationale</th>
+                <th>Expected Impact</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr style="background: #e8f5e9;">
+                <td><strong>5×5 Referral Challenge</strong></td>
+                <td>
+                    Every learner/graduate refers 5 people in 2026 (symbolic for 5th anniversary)
+                    <br><br>
+                    <strong>Incentive Tiers:</strong><br>
+                    • 1 referral: ALX swag<br>
+                    • 3 referrals: Monthly raffle (200 MAD)<br>
+                    • 5 referrals: "ALX Champion" + VIP Gala invite<br>
+                    • 10+ referrals: 1,000 MAD cash + Free next program
+                </td>
+                <td>
+                    50,000 alumni/learners (end 2025) = massive referral potential. Even 5% participation × 5 referrals each = 12,500 referred prospects. Low CAC, high trust (peer recommendation).
+                </td>
+                <td>
+                    <strong>1,500-2,000 enrollments</strong><br>
+                    (10-13% of target)<br>
+                    Ultra-low CPE: 8-12 MAD
+                </td>
+            </tr>
+            <tr>
+                <td><strong>Family Pack Groups</strong></td>
+                <td>
+                    Extended family enrolls together (cousins, siblings)<br><br>
+                    <strong>Playful Darija Challenges:</strong><br>
+                    • "اللي يخرج أولا يخلص العشا" (Whoever quits first pays for dinner)<br>
+                    • "اللي جاب أقل نقطة يغسل الماعن" (Lowest score does dishes)<br><br>
+                    <strong>Discounts:</strong><br>
+                    • 3-4 family: 20% off each<br>
+                    • 5+ family: 25% off each + family prize (500 MAD if all complete)
+                </td>
+                <td>
+                    Moroccan families tight-knit. Friendly competition + peer accountability = authentic growth driver. Cultural resonance (Darija messaging) = social sharing.
+                </td>
+                <td>
+                    <strong>400-600 enrollments</strong><br>
+                    (3-4% of target)<br>
+                    Organic spread, low CAC
+                </td>
+            </tr>
+            <tr>
+                <td><strong>Friends Group Package</strong></td>
+                <td>
+                    2-4+ friends enroll together<br><br>
+                    <strong>Discounts:</strong><br>
+                    • 2 friends: 10% off each<br>
+                    • 3 friends: 15% off each<br>
+                    • 4+ friends: 20% off each + dedicated mentor<br><br>
+                    Private WhatsApp group, leaderboard, completion bonuses
+                </td>
+                <td>
+                    Peer accountability reduces dropout (80% completion vs 70% solo). Social proof: friend's commitment validates decision. Viral mechanics: 1 friend convinces 2-3 more.
+                </td>
+                <td>
+                    <strong>600-800 enrollments</strong><br>
+                    (4-5% of target)<br>
+                    Higher retention = better outcomes
+                </td>
+            </tr>
+            <tr>
+                <td><strong>UGC Strategy (TikTok, Instagram)</strong></td>
+                <td>
+                    Encourage learners/alumni to create content:<br>
+                    • "My ALX Journey" TikToks<br>
+                    • Instagram Reels: "Day I Got My Job Offer"<br>
+                    • Parent testimonials (Darija, vertical, WhatsApp-ready)<br><br>
+                    ALX reshares best content, features creators
+                </td>
+                <td>
+                    Authentic > Branded content. UGC = social proof at scale. Morocco TikTok (12.4M users, 75% daily) = viral potential. Cost = 0 (user-generated).
+                </td>
+                <td>
+                    <strong>300-500 enrollments</strong><br>
+                    (2-3% of target)<br>
+                    Viral reach, zero production cost
+                </td>
+            </tr>
+            <tr>
+                <td><strong>SEO/GEO (Local Search)</strong></td>
+                <td>
+                    • Google Business Profile optimization (2 hubs)<br>
+                    • Reviews strategy (target 100+ reviews, 4.5+ rating)<br>
+                    • "Tech training near me" / "Formation Casablanca" local searches<br>
+                    • Blog content: "Complete Guide to Tech Careers Morocco 2026"<br>
+                    • AI search optimization (ChatGPT, Perplexity citations)
+                </td>
+                <td>
+                    High-intent searchers (actively looking for tech training) = high conversion. Long-term compounding (Year 1 investment → Year 2-3 doubles). Cost-effective (no ad spend after content created).
+                </td>
+                <td>
+                    <strong>600-800 enrollments</strong><br>
+                    (4-5% of target)<br>
+                    Organic, compounds over time
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    
+    <div class="highlight-box" style="margin-top: 25px;">
+        <strong>Combined Growth Hacking Impact:</strong> 3,400-4,700 enrollments (23-31% of 15,000 target) at ultra-low CAC. Community-driven = sustainable, scalable, authentic.
+    </div>
+</div>
+
+<hr class="divider">
+
+<!-- SLIDE 17: CHANNEL MIX & ATTRIBUTION -->
+<div class="slide">
+    <div class="slide-number">SLIDE 17</div>
+    <h1>Channel Mix & Attribution Model</h1>
+    
+    <p style="margin-bottom: 25px; font-size: 15px; color: #7f8c8d;"><strong>Note:</strong> Percentages represent expected enrollment contribution by source (first-touch attribution). Budget allocations follow separate analysis based on CPE and channel maturity.</p>
+    
+    <table>
+        <thead>
+            <tr>
+                <th>Channel</th>
+                <th>Expected Enrollments</th>
+                <th>% of Total (15,000)</th>
+                <th>Strategic Role</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr style="background: #e8f5e9;">
+                <td><strong>Referral Programs (5×5 + Family + Friends)</strong></td>
+                <td>2,500-3,400</td>
+                <td><strong>17-23%</strong></td>
+                <td>Lowest CAC, highest trust, community-driven growth engine</td>
+            </tr>
+            <tr>
+                <td><strong>PR & Owned Media (Announcements, ALX TV)</strong></td>
+                <td>1,500-2,000</td>
+                <td>10-13%</td>
+                <td>Brand building, credibility, national visibility, top-of-funnel awareness</td>
+            </tr>
+            <tr>
+                <td><strong>Physical Outreach (Road Trip + Events)</strong></td>
+                <td>1,200-1,500</td>
+                <td>8-10%</td>
+                <td>Human connection, trust-building, regional penetration, local media</td>
+            </tr>
+            <tr>
+                <td><strong>Meta (Facebook + Instagram)</strong></td>
+                <td>1,200-1,500</td>
+                <td>8-10%</td>
+                <td>Largest reach (20.5M FB, 11.9M IG), targeting precision, proven CPE</td>
+            </tr>
+            <tr>
+                <td><strong>Digital Foundations FREE Upsells</strong></td>
+                <td>900-1,200</td>
+                <td>6-8%</td>
+                <td>Conversion engine: FREE trial → paid program (30-40% conversion)</td>
+            </tr>
+            <tr>
+                <td><strong>SEO/GEO + Organic Search</strong></td>
+                <td>600-900</td>
+                <td>4-6%</td>
+                <td>High-intent searchers, long-term compounding, cost-effective</td>
+            </tr>
+            <tr>
+                <td><strong>TikTok (Organic + UGC)</strong></td>
+                <td>600-900</td>
+                <td>4-6%</td>
+                <td>Youth engagement (12.4M users, 75% daily), viral potential, authentic content</td>
+            </tr>
+            <tr>
+                <td><strong>WhatsApp (Community + Automation)</strong></td>
+                <td>600-800</td>
+                <td>4-5%</td>
+                <td>Morocco's #1 platform (21M users, 95% daily), parent groups, 1-to-1 conversions</td>
+            </tr>
+            <tr>
+                <td><strong>Google Ads (Search + Display)</strong></td>
+                <td>500-700</td>
+                <td>3-5%</td>
+                <td>High-intent keywords, retargeting, capture active seekers</td>
+            </tr>
+            <tr>
+                <td><strong>LinkedIn</strong></td>
+                <td>300-500</td>
+                <td>2-3%</td>
+                <td>Professional pivot segment, parent targeting (job titles: Manager, Director)</td>
+            </tr>
+            <tr>
+                <td><strong>Traditional Media (Paid Placements)</strong></td>
+                <td>400-600</td>
+                <td>3-4%</td>
+                <td>Hespress, We Love Buzz, Al3omk = credibility + reach (ONG partnership rates)</td>
+            </tr>
+            <tr>
+                <td><strong>Direct / Walk-In / Other</strong></td>
+                <td>2,200-3,000</td>
+                <td>15-20%</td>
+                <td>Brand awareness residual, word-of-mouth, untrackable sources</td>
+            </tr>
+            <tr style="background: #f8f9fa; font-weight: 700;">
+                <td><strong>TOTAL</strong></td>
+                <td><strong>15,000</strong></td>
+                <td><strong>100%</strong></td>
+                <td>Diversified mix reduces over-reliance on single channel</td>
+            </tr>
+        </tbody>
+    </table>
+    
+    <div class="highlight-box" style="margin-top: 25px;">
+        <strong>Key Insight:</strong> Referrals (17-23%) + Digital Foundations FREE (6-8%) = 23-31% of enrollments from low-CAC sources. Paid media (Meta, Google, LinkedIn) = 13-18% combined. Diversified = resilient to single channel underperformance.
+    </div>
+</div>
+
+<hr class="divider">
+
+<!-- SLIDE 18: MARKETING FUNNEL -->
+<div class="slide">
+    <div class="slide-number">SLIDE 18</div>
+    <h1>Marketing Funnel</h1>
+    
+    <p style="margin-bottom: 25px; font-size: 15px; color: #7f8c8d;">Four-stage journey highlighting PR, Road Trip, Gala Event, and ALX Morocco TV as key elements at Top of Funnel</p>
+    
+    <table>
+        <thead>
+            <tr>
+                <th>Stage</th>
+                <th>Goal</th>
+                <th>Key Tactics</th>
+                <th>Metrics</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr style="background: #e8f5e9;">
+                <td><strong>AWARENESS<br>(Top of Funnel)</strong></td>
+                <td>Reach 400,000+ Moroccans with ALX brand message</td>
+                <td>
+                    <strong>PR & Media Relations:</strong> Press releases, TV/radio interviews, podcast features<br>
+                    <strong>5th Anniversary Road Trip:</strong> 6 cities, 6,000+ conversations, regional media coverage<br>
+                    <strong>Gala Event:</strong> 500 attendees, 10-15M media impressions, national celebration<br>
+                    <strong>ALX Morocco TV:</strong> YouTube hub + multi-platform repurposing (TikTok, Instagram, Facebook)<br>
+                    <strong>Social Media Organic:</strong> Facebook, Instagram, TikTok, LinkedIn content<br>
+                    <strong>SEO & AI Search:</strong> Google rankings, ChatGPT/Perplexity visibility
+                </td>
+                <td>
+                    • 15M+ media impressions<br>
+                    • 400K+ website visitors<br>
+                    • 8M+ social media reach<br>
+                    • 40%+ brand awareness (target demo survey)
+                </td>
+            </tr>
+            <tr>
+                <td><strong>CONSIDERATION<br>(Mid Funnel)</strong></td>
+                <td>Convert awareness into interest, drive application starts</td>
+                <td>
+                    <strong>Email Marketing:</strong> Automated nurture sequences (Welcome, Success stories, FAQ)<br>
+                    <strong>Webinars:</strong> Live Q&A sessions (monthly, 100-200 attendees)<br>
+                    <strong>Digital Foundations FREE Trial:</strong> 2 weeks, no credit card, test ALX experience<br>
+                    <strong>Orientation Resources:</strong> Program comparison quiz, "Day in Life" videos, Career Guide PDF<br>
+                    <strong>WhatsApp Engagement:</strong> Application support, parent groups, community conversations<br>
+                    <strong>Retargeting Ads:</strong> Follow website visitors across Meta, Google, LinkedIn
+                </td>
+                <td>
+                    • 20,000+ application starts<br>
+                    • 6,000+ webinar/event attendees<br>
+                    • 30,000+ email/WhatsApp subscribers<br>
+                    • 5%+ content engagement rate
+                </td>
+            </tr>
+            <tr>
+                <td><strong>CONVERSION<br>(Bottom Funnel)</strong></td>
+                <td>Convert applicants into enrolled learners</td>
+                <td>
+                    <strong>Paid Advertising:</strong> Meta, Google, LinkedIn (drive applications)<br>
+                    <strong>WhatsApp Automation:</strong> Application abandonment recovery sequences<br>
+                    <strong>Referral Programs:</strong> 5×5 Challenge, Family Pack, Friends Group incentives<br>
+                    <strong>Urgency Campaigns:</strong> Cohort start dates, enrollment deadlines, limited spots<br>
+                    <strong>1-on-1 Orientation Calls:</strong> Personalized guidance for hesitant prospects
+                </td>
+                <td>
+                    • 15,000 enrollments<br>
+                    • 75% application completion rate<br>
+                    • 50 MAD blended CPE (effective)<br>
+                    • 95%+ payment success ($5 collection)
+                </td>
+            </tr>
+            <tr>
+                <td><strong>RETENTION<br>(Post-Enrollment)</strong></td>
+                <td>Ensure learners complete programs and achieve employment</td>
+                <td>
+                    <strong>Community Support:</strong> WhatsApp groups, peer learning, mentorship<br>
+                    <strong>Progress Check-ins:</strong> Weekly motivational emails, milestone celebrations<br>
+                    <strong>Alumni Network:</strong> Connect learners with graduates for guidance<br>
+                    <strong>Job Placement Support:</strong> The ROOM platform, resume help, interview prep<br>
+                    <strong>Friends/Family Groups:</strong> Peer accountability, friendly competition leaderboards
+                </td>
+                <td>
+                    • 95% program start rate<br>
+                    • 85% active at 30 days<br>
+                    • 70% completion rate<br>
+                    • 85% employed within 6 months<br>
+                    • 70+ Alumni NPS
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+<hr class="divider">
+
+<!-- SLIDE 19: BUDGET FRAMEWORK -->
+<div class="slide">
+    <div class="slide-number">SLIDE 19</div>
+    <h1>Budget Framework vs Channel Attribution</h1>
+    
+    <p style="margin-bottom: 25px; font-size: 15px; color: #7f8c8d;"><strong>Approach:</strong> Budget estimated based on 30% growth target (15,000 enrollments from ~11,500 baseline 2025) and expected channel contribution percentages. Gala budgeted separately (operations/events, not marketing).</p>
+    
+    <table>
+        <thead>
+            <tr>
+                <th>Channel / Category</th>
+                <th>Expected Enrollments</th>
+                <th>% of Total</th>
+                <th>Estimated Budget Allocation</th>
+                <th>Notes</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>Referral Programs</strong></td>
+                <td>2,500-3,400</td>
+                <td>17-23%</td>
+                <td>Low (incentive-based)</td>
+                <td>5×5, Family Pack, Friends Groups = ultra-low CAC (8-15 MAD)</td>
+            </tr>
+            <tr>
+                <td><strong>PR & Media Relations</strong></td>
+                <td>1,500-2,000</td>
+                <td>10-13%</td>
+                <td>Moderate-High</td>
+                <td>Agency fees, paid placements (ONG rates), strategic interviews</td>
+            </tr>
+            <tr>
+                <td><strong>Physical Outreach (Road Trip)</strong></td>
+                <td>1,200-1,500</td>
+                <td>8-10%</td>
+                <td>Moderate</td>
+                <td>6 cities, austere execution (transport, accommodation, materials)</td>
+            </tr>
+            <tr>
+                <td><strong>Meta (Facebook + Instagram)</strong></td>
+                <td>1,200-1,500</td>
+                <td>8-10%</td>
+                <td>Moderate-High</td>
+                <td>Largest paid channel, proven performance, quarterly campaigns</td>
+            </tr>
+            <tr>
+                <td><strong>ALX Morocco TV (Content Production)</strong></td>
+                <td>Indirect (supports PR/Organic)</td>
+                <td>-</td>
+                <td>Moderate</td>
+                <td>Podcast, documentaries, UGC (freelancer model: 2,500-3,000 MAD/video)</td>
+            </tr>
+            <tr>
+                <td><strong>Digital Foundations FREE (Gateway)</strong></td>
+                <td>900-1,200</td>
+                <td>6-8%</td>
+                <td>Low</td>
+                <td>Conversion engine, no acquisition cost (organic + paid via other channels)</td>
+            </tr>
+            <tr>
+                <td><strong>SEO/GEO + Content</strong></td>
+                <td>600-900</td>
+                <td>4-6%</td>
+                <td>Low</td>
+                <td>One-time investment, compounds over time, organic long-term</td>
+            </tr>
+            <tr>
+                <td><strong>TikTok (Organic + UGC)</strong></td>
+                <td>600-900</td>
+                <td>4-6%</td>
+                <td>Very Low</td>
+                <td>Organic-first, influencer partnerships (TikTok ads unavailable Morocco)</td>
+            </tr>
+            <tr>
+                <td><strong>WhatsApp (Community + Automation)</strong></td>
+                <td>600-800</td>
+                <td>4-5%</td>
+                <td>Low-Moderate</td>
+                <td>Business API, parent groups, UGC content distribution</td>
+            </tr>
+            <tr>
+                <td><strong>Google Ads</strong></td>
+                <td>500-700</td>
+                <td>3-5%</td>
+                <td>Moderate</td>
+                <td>Search (high intent) + Display (retargeting)</td>
+            </tr>
+            <tr>
+                <td><strong>LinkedIn</strong></td>
+                <td>300-500</td>
+                <td>2-3%</td>
+                <td>Low-Moderate</td>
+                <td>Professional segment, parent targeting, sponsored content</td>
+            </tr>
+            <tr>
+                <td><strong>Traditional Media (Paid Placements)</strong></td>
+                <td>400-600</td>
+                <td>3-4%</td>
+                <td>Moderate</td>
+                <td>Hespress, We Love Buzz, Al3omk (ONG partnership rates)</td>
+            </tr>
+            <tr>
+                <td><strong>Contingency / Optimization</strong></td>
+                <td>-</td>
+                <td>-</td>
+                <td>10-12%</td>
+                <td>Mid-year pivots, competitive response, opportunity seizure</td>
+            </tr>
+            <tr style="background: #fff3cd;">
+                <td><strong>5th Anniversary Gala</strong></td>
+                <td>300-500 (direct applications)</td>
+                <td>2-3%</td>
+                <td><strong>Separate Budget</strong></td>
+                <td><strong>Budgeted via operations/events (not marketing channel allocation)</strong></td>
+            </tr>
+        </tbody>
+    </table>
+    
+    <div class="highlight-box" style="margin-top: 25px;">
+        <strong>Budget Philosophy:</strong> Allocate based on channel efficiency (CPE) and strategic role. Prioritize low-CAC channels (Referrals, SEO, TikTok organic) while investing strategically in brand-building (PR, Road Trip, ALX TV) and proven paid channels (Meta, Google). 10-12% contingency enables mid-year optimization and competitive response.
+    </div>
+    
+    <h2 style="margin-top: 40px;">2026 Marketing Budget: 660K MAD</h2>
+    
+    <p style="margin: 15px 0; font-size: 14px; color: #7f8c8d;"><em>Gala event budgeted separately (operations). Conservative 15K target, stretch to 18K with momentum.</em></p>
+    
+    <table>
+        <thead>
+            <tr>
+                <th>Category</th>
+                <th>Breakdown</th>
+                <th style="text-align: right;">Budget (MAD)</th>
+                <th style="text-align: right;">% of Total</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>Paid Lead Gen</strong></td>
+                <td>Meta (180K) + Google Ads (60K) + LinkedIn (25K)</td>
+                <td style="text-align: right;">265,000</td>
+                <td style="text-align: right;">40%</td>
+            </tr>
+            <tr>
+                <td><strong>PR + Media + Influenceurs</strong></td>
+                <td>Agency fees, paid placements, strategic interviews, influencer partnerships</td>
+                <td style="text-align: right;">150,000</td>
+                <td style="text-align: right;">23%</td>
+            </tr>
+            <tr>
+                <td><strong>Road Trip</strong></td>
+                <td>6 cities transport, accommodation, materials, local activations</td>
+                <td style="text-align: right;">90,000</td>
+                <td style="text-align: right;">14%</td>
+            </tr>
+            <tr>
+                <td><strong>Video Production (ALX TV)</strong></td>
+                <td>Freelancer model, podcast, documentaries, UGC content</td>
+                <td style="text-align: right;">60,000</td>
+                <td style="text-align: right;">9%</td>
+            </tr>
+            <tr>
+                <td><strong>Referral Program Incentives</strong></td>
+                <td>5×5 Challenge prizes, Family Pack rewards, merchandise, gamification</td>
+                <td style="text-align: right;">60,000</td>
+                <td style="text-align: right;">9%</td>
+            </tr>
+            <tr>
+                <td><strong>Contingency / Optimization</strong></td>
+                <td>Mid-year pivots, competitive response, opportunity seizure</td>
+                <td style="text-align: right;">35,000</td>
+                <td style="text-align: right;">5%</td>
+            </tr>
+            <tr style="background: #e8f5e9; font-weight: 700;">
+                <td><strong>TOTAL</strong></td>
+                <td></td>
+                <td style="text-align: right;"><strong>660,000</strong></td>
+                <td style="text-align: right;"><strong>100%</strong></td>
+            </tr>
+        </tbody>
+    </table>
+    
+    <h3 style="margin-top: 30px;">Expected ROI Framework</h3>
+    
+    <div class="two-column">
+        <div class="box">
+            <strong>Paid Lead Gen (265K → 3,200-3,800 enrollments)</strong><br>
+            CPE: 70-83 MAD | Direct attribution, measurable, scalable
+        </div>
+        <div class="box blue">
+            <strong>PR + Influencers (150K → 1,800-2,200 enrollments)</strong><br>
+            CPE: 68-83 MAD | Brand-building + direct applications, national visibility
+        </div>
+    </div>
+    
+    <div class="two-column">
+        <div class="box purple">
+            <strong>Referral Incentives (60K → 2,800-3,600 enrollments)</strong><br>
+            CPE: 17-21 MAD | Lowest CAC, community-driven, viral growth
+        </div>
+        <div class="box orange">
+            <strong>Road Trip + Video (150K → 1,800-2,400 enrollments)</strong><br>
+            CPE: 63-83 MAD | Regional penetration + content assets for year-round use
+        </div>
+    </div>
+    
+    <div class="highlight-box" style="margin-top: 20px;">
+        <strong>Blended CPE: 38-44 MAD</strong> (660K ÷ 15,000 enrollments) | <strong>Conservative target: 15K</strong> | <strong>Stretch with momentum: 18K</strong> (37 MAD CPE) - proving 20K/year model for 2027-2030. Organic channels (SEO, TikTok, WhatsApp, Digital Foundations) + Gala event deliver 4,000-5,000 additional enrollments at near-zero marginal cost.
+    </div>
+</div>
+
+<hr class="divider">
+
+<!-- SLIDE 20: CUMULATIVE IMPACT 2021-2030 -->
+<div class="slide">
+    <div class="slide-number">SLIDE 20</div>
+    <h1>Cumulative Impact: 2021-2030 Trajectory</h1>
+    
+    <div class="metric-grid">
+        <div class="metric-card">
+            <div class="metric-value">150,000</div>
+            <div class="metric-label">Total Trained by 2030</div>
+        </div>
+        <div class="metric-card" style="background: linear-gradient(135deg, #3498db 0%, #2980b9 100%);">
+            <div class="metric-value">90,000</div>
+            <div class="metric-label">Jobs Created (70% completion × 85% employability)</div>
+        </div>
+        <div class="metric-card" style="background: linear-gradient(135deg, #9b59b6 0%, #8e44ad 100%);">
+            <div class="metric-value">37.5%</div>
+            <div class="metric-label">Of Morocco Digital 2030's 240K Jobs Goal</div>
+        </div>
+        <div class="metric-card" style="background: linear-gradient(135deg, #f39c12 0%, #e67e22 100%);">
+            <div class="metric-value">5%</div>
+            <div class="metric-label">Of ALX Africa's 3M Continental Target</div>
+        </div>
+    </div>
+    
+    <h2>Enrollment Trajectory (2021-2030)</h2>
+    
+    <table>
+        <thead>
+            <tr>
+                <th>Period</th>
+                <th>Annual Enrollments</th>
+                <th>Cumulative Total</th>
+                <th>Strategic Phase</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>2021-2025 (Years 1-4)</strong></td>
+                <td>~10,000-12,500/year avg</td>
+                <td>50,000</td>
+                <td><strong>Foundation:</strong> ALX programs reach Morocco, prove model, establish brand, 85% employment rate achieved</td>
+            </tr>
+            <tr style="background: #e8f5e9;">
+                <td><strong>2026 (Year 5)</strong></td>
+                <td><strong>15,000 (+30% growth)</strong></td>
+                <td><strong>65,000</strong></td>
+                <td><strong>Scale:</strong> 5th anniversary momentum, Road Trip + Gala, ALX TV launch, proof of concept for 20K/year pace</td>
+            </tr>
+            <tr>
+                <td><strong>2027-2030 (Years 6-9)</strong></td>
+                <td>~20,000-21,250/year avg</td>
+                <td>150,000</td>
+                <td><strong>National Leadership:</strong> Sustain 20K+ annually, position as cornerstone solution for Morocco Digital 2030</td>
+            </tr>
+        </tbody>
+    </table>
+    
+    <h2>Economic Impact by 2030</h2>
+    
+    <div class="two-column">
+        <div>
+            <h3>Job Creation Calculation</h3>
+            <div class="box">
+                <strong>150,000 trained</strong><br>
+                × 70% completion rate<br>
+                = 105,000 completers<br><br>
+                <strong>105,000 completers</strong><br>
+                × 85% employability rate<br>
+                = <strong>90,000 jobs created</strong>
+            </div>
+        </div>
+        
+        <div>
+            <h3>National Contribution</h3>
+            <div class="box blue">
+                <strong>Morocco Digital 2030 Goal:</strong> 240,000 tech jobs needed by 2030
+                <br><br>
+                <strong>ALX Contribution:</strong> 90,000 jobs created = <strong>37.5% of national goal</strong>
+                <br><br>
+                <strong>Positioning:</strong> ALX Morocco = major contributor to national digital transformation agenda
+            </div>
+        </div>
+    </div>
+    
+    <div class="highlight-box" style="margin-top: 30px;">
+        <strong>National Impact:</strong> By contributing 90,000 jobs (37.5% of Morocco Digital 2030's goal), ALX Morocco positions itself as a cornerstone partner in the kingdom's digital transformation. This scale demonstrates how accessible, outcome-driven tech education can meaningfully address Morocco's skills gap and youth employment challenges.
+    </div>
+    
+    <div class="box blue" style="margin-top: 25px;">
+        <strong>Continental Context:</strong> Morocco represents 2.7% of Africa's population but will deliver 5% of ALX Africa's 3M learner target by 2030. This excellence positions Morocco as a regional hub within ALX's pan-African strategy.
+    </div>
+    
+    <div class="box orange" style="margin-top: 25px;">
+        <strong>2026 Opportunity:</strong> Achieving 15,000 enrollments (30% growth) proves the model works at scale, validating that we can sustainably deliver 20,000+ annually from 2027-2030. This year establishes the foundation and operational muscle for the next four years of impact.
+    </div>
+</div>
+
+<hr class="divider">
+
+<div style="text-align: center; padding: 40px; background: #2c3e50; color: white; margin-top: 40px;">
+    <h2 style="color: white; border: none; margin-bottom: 15px;">ALX Morocco 2026 Strategy</h2>
+    <p style="margin: 0; opacity: 0.9;">Prepared for Strategic Review | November 2025</p>
+    <p style="margin-top: 10px; font-size: 14px; opacity: 0.8;">50,000 Trained → 150,000 by 2030 | Morocco as ALX Africa's Flagship Operation</p>
+    <p style="margin-top: 20px; font-size: 13px; opacity: 0.7;">Prepared by Zakaria Gallouch, Comms & Marketing Specialist</p>
+</div>
+
+</body>
+</html>
